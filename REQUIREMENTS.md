@@ -28,7 +28,7 @@ Create a Python script that accepts a string and classifies it into one of six c
 | trod   | D |
 | above  | P |
 | trade  | V |
-| aruvi  | X |
+| aruvi  | P |
 | ha     | S |
 | saachi | X |
 | 123432 | P |
